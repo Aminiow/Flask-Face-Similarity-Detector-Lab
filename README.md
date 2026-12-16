@@ -7,7 +7,7 @@ A self-hosted workspace for comparing faces across many recognition models, clus
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#-license)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![FastAPI 0.100+](https://img.shields.io/badge/FastAPI-0.100%2B-teal.svg)](https://fastapi.tiangolo.com/)
-[![Version](https://img.shields.io/badge/version-1.16.0-blue.svg)](#)
+[![Version](https://img.shields.io/badge/version-1.12.0-blue.svg)](#)
 
 > ⚠️ **Disclaimer:** This project is for personal use. Face recognition is sensitive technology — only use it on people who have consented, and respect local privacy laws.
 
