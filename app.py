@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Face Similarity Lab — Local-first face comparison studio.
+Face Similarity Lab — Local-first face comparison studio - (Version 1.12.0).
 
 A single-file FastAPI application that:
 
@@ -84,7 +84,7 @@ os.environ.update({
     "TF_CPP_MIN_LOG_LEVEL": "2",
 })
 
-V = "3.2.0"
+V = "1.12.0"
 
 
 def bn():
