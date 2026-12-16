@@ -1,15 +1,15 @@
-# 🧬 Face Similarity Lab
+# 🧬 Face Similarity Detector Lab
 
 **Local-first face comparison studio — a single-file FastAPI application.**
 
 A self-hosted workspace for comparing faces across many recognition models, clustering them by similarity, and inspecting region and colour signals.
 
-**Version:** `3.2.0`
+**Version:** `1.16.0`
 
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-teal.svg)
-![Version](https://img.shields.io/badge/version-3.2.0-blue.svg)
+![Version](https://img.shields.io/badge/version-1.16.0-blue.svg)
 
 > ⚠️ **Disclaimer:** This project is for personal use. Face recognition is sensitive technology — only use it on people who have consented, and respect local privacy laws.
 
